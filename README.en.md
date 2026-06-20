@@ -6,7 +6,19 @@
 >
 > Inspired by an X demo (Codex + an infinite canvas). This wires it up from **ready-made open-source bricks** — **no canvas to build, image generation runs on your existing ChatGPT plan (no API key, no per-image billing), and the assistant can be Claude Code or Codex.**
 
-> 📷 Add a screenshot/recording at `docs/demo.png`, then reference it here: `![demo](docs/demo.png)`
+![demo](docs/cover-cash.png)
+
+## 🖼️ Examples (all actually made with it)
+
+The warm watercolor cover above was made like this: one prompt → image on the canvas → **draw arrow annotations on the canvas** ("turn the cash into USD / make the 钱 glyph bigger / remove that flower") → let it regenerate (image-to-image).
+
+| Before | After (annotation-driven redraw) |
+|:---:|:---:|
+| ![before](docs/cover-cash-before.png) | ![after](docs/cover-cash.png) |
+
+Same style, another one:
+
+![infra](docs/cover-infra.png)
 
 ## How it works
 

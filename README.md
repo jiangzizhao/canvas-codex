@@ -6,7 +6,19 @@
 >
 > 灵感来自一条 X 上的演示(Codex + 无限画布)。这里把它拆成**几块现成的开源积木**拼起来——**画布不用自己写,生图走你已有的 ChatGPT 套餐(不用 API key、不按张烧钱),AI 助手用 Claude Code 或 Codex 都行。**
 
-> 📷 建议把一张演示截图/录屏放到 `docs/demo.png`,再在这里引用:`![demo](docs/demo.png)`
+![demo](docs/cover-cash.png)
+
+## 🖼️ 示例(都是用它真做出来的)
+
+上面这张暖色水彩封面,流程就是:跟 AI 说一句话出图 → **在画布上画箭头批注**("手里换成美元 / 「钱」字放大 / 去掉那朵花")→ 让它图生图重画。
+
+| 改之前 | 批注重画之后 |
+|:---:|:---:|
+| ![before](docs/cover-cash-before.png) | ![after](docs/cover-cash.png) |
+
+同一套风格再来一张:
+
+![infra](docs/cover-infra.png)
 
 ## 它怎么工作
 
