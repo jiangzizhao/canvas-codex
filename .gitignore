@@ -1,0 +1,20 @@
+# local generated images
+assets/generated/
+*.png
+*.jpg
+*.jpeg
+*.webp
+!docs/*.png
+!docs/*.gif
+
+# os / editor
+.DS_Store
+*.log
+
+# never commit the cloned upstreams (install.sh fetches them)
+vendor/
+tools/
+mcp_excalidraw/
+chatgpt-imagegen/
+chrome-use-src/
+node_modules/
