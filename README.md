@@ -161,6 +161,10 @@ codex mcp add excalidraw \
 - `web` 后端是**浏览器自动化**,比 API 脆;生图时 Chrome 会弹"chrome-use 已开始调试此浏览器"横幅,**正常,别点停止**。
 - 免费/Go 套餐**每日生图有上限**,撞到了等次日或临时改用 API。
 
+## 🔗 相关项目
+
+- [ref-mg-video-skill](https://github.com/jiangzizhao/ref-mg-video-skill) —— 参考图驱动的 **MG 动画视频** skill（Claude Code / Codex）。它把 canvas-codex 里的 `chatgpt-imagegen` 当生图后端:一张参考图定风格 → 出一套风格统一的插画 → 抠透明元素 → Remotion 合成定格动画渲成 mp4。**先定风格 → 出图 → 再动画。**
+
 ## 📜 免责声明
 
 `web` 后端通过浏览器自动化使用你的 ChatGPT 网页订阅,属于 **OpenAI 服务条款的灰色地带**。本项目仅供**个人本地学习/自用**,请勿用于对外服务或大规模滥用;由此产生的账号风险自负。需要合规稳定的方案请改用 OpenAI 官方 API。

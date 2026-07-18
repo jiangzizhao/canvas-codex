@@ -161,6 +161,10 @@ Then just say: "draw a cat" → it runs `gen.sh`, places the image; box a region
 - The `web` backend is **browser automation**, more fragile than an API; while generating, Chrome shows a "chrome-use started debugging this browser" banner — **that's normal, don't click stop**.
 - Free/Go plans have a **daily image cap**; if you hit it, wait a day or switch to the API.
 
+## 🔗 Related
+
+- [ref-mg-video-skill](https://github.com/jiangzizhao/ref-mg-video-skill) — a reference-driven **MG animation video** skill (Claude Code / Codex). It uses canvas-codex's `chatgpt-imagegen` as its image backend: one reference image locks the style → generate a consistent illustration set → cut out transparent elements → compose stop-motion animation in Remotion → render mp4. **Lock style → generate → then animate.**
+
 ## 📜 Disclaimer
 
 The `web` backend uses your ChatGPT web subscription via browser automation, which is a **gray area under OpenAI's Terms of Service**. This project is for **personal, local use only** — don't run it as a public service or abuse it at scale; account risk is your own. For a compliant, stable setup, use the official OpenAI API.
